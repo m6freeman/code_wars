@@ -1,0 +1,8 @@
+
+fn multiply(a:i32, b:i32) -> i32 {
+  a * b
+}
+
+fn main() -> () {
+    multiply(3, 5);
+}
